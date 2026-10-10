@@ -1,0 +1,14 @@
+{
+    "version":  "1.1.0",
+    "description":  "Strip EXIF and GPS metadata from JPEG and PNG, at the byte level.",
+    "homepage":  "https://github.com/danyblitz-bit/photo-metaclean",
+    "license":  "MIT",
+    "url":  "https://github.com/danyblitz-bit/photo-metaclean/releases/download/v1.1.0/photo-metaclean.exe#/photo-metaclean.exe",
+    "hash":  "2CE3A44D70B28E1D5963745711CA5572E4BF0A0FD6084A8BB46ACBFF3B6DDC30",
+    "bin":  [
+                [
+                    "photo-metaclean.exe",
+                    "photometaclean"
+                ]
+            ]
+}
