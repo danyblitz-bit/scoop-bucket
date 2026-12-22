@@ -1,14 +1,18 @@
 {
-    "version":  "1.0.1",
-    "description":  "Audit and strip hidden metadata (Info and XMP) from PDFs, at the byte level.",
-    "homepage":  "https://github.com/danyblitz-bit/pdf-metaclean",
-    "license":  "MIT",
-    "url":  "https://github.com/danyblitz-bit/pdf-metaclean/releases/download/v1.0.1/pdf-metaclean.exe#/pdf-metaclean.exe",
-    "hash":  "3D23626CA73F05949B034DD01DB737831FE7126AC45535D6824E4A499D9FFBDC",
-    "bin":  [
-                [
-                    "pdf-metaclean.exe",
-                    "pdfmetaclean"
-                ]
-            ]
+    "version": "1.0.2",
+    "description": "Inspect and remove PDF document information and catalog XMP.",
+    "homepage": "https://github.com/danyblitz-bit/pdf-metaclean",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/danyblitz-bit/pdf-metaclean/releases/download/v1.0.2/pdf-metaclean.exe",
+            "hash": "0fc05f8ecfcf9966b20c2a7a9a6d15a9c66e9ec5236ce5b0f550dc39454be098"
+        }
+    },
+    "bin": [
+        [
+            "pdf-metaclean.exe",
+            "pdfmetaclean"
+        ]
+    ]
 }
